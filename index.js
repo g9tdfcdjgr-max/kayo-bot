@@ -650,7 +650,7 @@ client.on('guildMemberAdd', async member => {
     if (!welcomeChannel) return;
     const embed = new EmbedBuilder()
         .setTitle('👾 Nouveau joueur dans l\'arène !')
-        .setDescription(`🎮 Bienvenue sur **Kayo**, ${member} !`)
+        .setDescription(`🎮 Bienvenue sur **IXY CORP**, ${member} !`)
         .setColor('#FF4500')
         .setThumbnail(member.user.displayAvatarURL())
         .setTimestamp();
